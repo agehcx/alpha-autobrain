@@ -1,0 +1,17 @@
+[
+  {
+    "expression": "close / ts_mean(close, 20) - 1",
+    "settings": { "region": "USA", "universe": "TOP3000", "neutralization": "SUBINDUSTRY" }
+  },
+  {
+    "expression": "-ts_rank(returns, 5)",
+    "settings": { "region": "USA", "universe": "TOP1000", "delay": 1, "decay": 5 }
+  },
+  {
+    "expression": "rank(ts_delta(close, 5))",
+    "settings": { "region": "USA", "universe": "TOP500", "neutralization": "INDUSTRY" }
+  },
+  {
+    "expression": "-ts_corr(rank(close), rank(volume), 10)"
+  }
+]

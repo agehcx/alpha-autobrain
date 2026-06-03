@@ -1,0 +1,11 @@
+# One alpha expression per line. Blank lines and lines starting with '#' are ignored.
+# Run with:  python automate.py alphas.txt
+
+close / ts_mean(close, 20) - 1
+-ts_rank(returns, 5)
+rank(ts_delta(close, 5))
+ts_mean(volume, 10) / ts_mean(volume, 60) - 1
+-ts_corr(rank(close), rank(volume), 10)
+ts_zscore(close, 60)
+rank(returns) - rank(ts_delta(returns, 1))
+-ts_corr(open, close, 20)

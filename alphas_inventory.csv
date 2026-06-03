@@ -1,0 +1,423 @@
+alpha_id,status,expression,region,universe,delay,neutralization,dateCreated,sharpe,fitness,turnover,returns,drawdown,margin
+vRm8KR73,UNSUBMITTED,"-ts_corr(rank(close), rank(volume), 10)",USA,TOP3000,1,SUBINDUSTRY,2026-06-03T02:08:33-04:00,0.7,0.27,0.1854,0.0282,0.0735,0.000304
+le0pmYbx,UNSUBMITTED,"rank(ts_delta(close, 5))",USA,TOP500,1,INDUSTRY,2026-06-03T01:57:57-04:00,-0.55,-0.3,0.233,-0.0677,0.3918,-0.000581
+kqKEAGXd,UNSUBMITTED,"-ts_rank(returns, 5)",USA,TOP1000,1,SUBINDUSTRY,2026-06-03T01:57:04-04:00,1.67,0.65,0.859,0.1286,0.0917,0.000299
+wpeKrob2,UNSUBMITTED,"close / ts_mean(close, 20) - 1",USA,TOP3000,1,SUBINDUSTRY,2026-06-03T01:56:19-04:00,-0.69,-0.6,0.1381,-0.1046,0.6508,-0.001514
+kqnLKOxL,UNSUBMITTED,"ts_decay_linear(rank(((1 - rank((ts_std_dev(returns, 2) / ts_std_dev(returns, 5)))) + (1 - rank(ts_delta(close, 1))))), 4)",USA,TOP3000,1,SUBINDUSTRY,2026-05-14T16:15:07-04:00,1.99,0.74,0.8475,0.1173,0.0625,0.000277
+blNW99Gp,UNSUBMITTED,"rank(((1 - rank((ts_std_dev(returns, 2) / ts_std_dev(returns, 5)))) + (1 - rank(ts_delta(close, 1)))))",USA,TOP3000,1,SUBINDUSTRY,2026-05-14T16:12:05-04:00,2.16,0.62,1.304,0.1059,0.0341,0.000162
+N1n5O0Lq,UNSUBMITTED,"group_neutralize(multiply(rank(-returns), rank(volume/adv20)), sector)",USA,TOP3000,1,SUBINDUSTRY,2026-05-14T16:09:03-04:00,1.85,0.61,1.214,0.1322,0.0727,0.000218
+pwV73NqV,UNSUBMITTED,"(0 - (1 * (rank((ts_sum(returns, 10) / ts_sum(ts_sum(returns, 2), 3))) * rank((returns * cap)))))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T17:27:33-04:00,1.54,0.79,0.382,0.1015,0.0875,0.000532
+om3YZ2pm,UNSUBMITTED,((-1 * ((low - close) * (open^5))) / ((low - high) * (close^5))),USA,TOP3000,1,SUBINDUSTRY,2026-05-03T17:23:13-04:00,1.57,0.97,0.4125,0.1576,0.0748,0.000764
+78adMGxx,UNSUBMITTED,"(-1 * ts_corr(high, rank(volume), 5))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T17:16:18-04:00,1.06,0.47,0.2613,0.0516,0.1134,0.000395
+pwV7Zv2V,UNSUBMITTED,"(ts_rank((volume / adv20), 20) * ts_rank((-1 * ts_delta(close, 7)), 8))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T17:15:37-04:00,1.35,0.69,0.2935,0.0757,0.0393,0.000516
+1YagPnLR,UNSUBMITTED,(rank((vwap - close)) / rank((vwap + close))),USA,TOP3000,1,SUBINDUSTRY,2026-05-03T17:11:18-04:00,-0.23,-0.16,0.128,-0.0602,1.3715,-0.00094
+58aveo3M,UNSUBMITTED,(((high * low)^0.5) - vwap),USA,TOP3000,1,SUBINDUSTRY,2026-05-03T17:08:31-04:00,1.15,0.57,0.3657,0.0907,0.0771,0.000496
+ZY2ozVkx,UNSUBMITTED,"((-1 * rank(ts_std_dev(high, 10))) * ts_corr(high, volume, 10))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T17:05:30-04:00,0.96,0.51,0.1798,0.0517,0.0566,0.000575
+d5EQzvX2,UNSUBMITTED,"((-1 * rank((ts_delta(close, 7) * (1 - rank(ts_decay_linear((volume / adv20), 9)))))) * (1 + rank(ts_sum(returns, 250))))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T17:04:18-04:00,0.68,0.43,0.1792,0.0703,0.1337,0.000784
+0me8gROK,UNSUBMITTED,"((-1 * rank(ts_rank(close, 10))) * rank((close / open)))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T17:00:58-04:00,1.22,0.79,0.2821,0.1168,0.1032,0.000828
+pwV7Gokg,UNSUBMITTED,"((ts_rank(volume, 32) * (1 - ts_rank(((close + high) - low), 16))) * (1 - ts_rank(returns, 32)))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:57:08-04:00,1.34,0.92,0.2264,0.1056,0.0681,0.000933
+RR2rzWWb,UNSUBMITTED,"rank(((1 - rank((ts_std_dev(returns, 2) / ts_std_dev(returns, 5)))) + (1 - rank(ts_delta(close, 1)))))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:55:27-04:00,1.55,0.7,0.5163,0.1066,0.0826,0.000413
+WjagzjKP,UNSUBMITTED,rank((-1 * ((1 - (open / close))^1))),USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:53:32-04:00,1.46,0.86,0.4644,0.1611,0.1007,0.000694
+om3YJZzb,UNSUBMITTED,"((rank(rank(rank(ts_decay_linear((-1 * rank(rank(ts_delta(close, 10)))), 10)))) + rank((-1 * ts_delta(close, 3)))) + sign(scale(ts_corr(adv20, low, 12))))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:50:41-04:00,0.24,0.06,0.1896,0.012,0.1733,0.000127
+akAOQxR2,UNSUBMITTED,"scale(((ts_corr(adv20, low, 5) + ((high + low) / 2)) - close))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:48:09-04:00,0.05,0.0,0.3428,0.0034,0.2343,2e-05
+1YaglnxK,UNSUBMITTED,"((0.5 < rank((ts_sum(ts_corr(rank(volume), rank(vwap), 6), 2) / 2.0))) ? (-1 * 1) : 1)",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:44:27-04:00,0.68,0.21,0.2544,0.0248,0.0819,0.000195
+78advVlv,UNSUBMITTED,rank(((((-1 * returns) * adv20) * vwap) * (high - close))),USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:42:25-04:00,1.36,0.69,0.4803,0.1234,0.0942,0.000514
+1YaglqNM,UNSUBMITTED,"(((ts_sum(high, 20) / 20) < high) ? (-1 * ts_delta(high, 2)) : 0)",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:39:57-04:00,1.06,0.73,0.2542,0.1212,0.2069,0.000954
+om3YRX2E,UNSUBMITTED,"(-1 * (ts_delta(ts_corr(high, volume, 5), 5) * rank(ts_std_dev(close, 20))))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:37:58-04:00,-0.01,-0.0,0.4203,-0.0003,0.0767,-2e-06
+QP2QObqp,UNSUBMITTED,"((((ts_sum(close, 8) / 8) + ts_std_dev(close, 8)) < (ts_sum(close, 2) / 2)) ? (-1 * 1) : (((ts_sum(close, 2) / 2) < ((ts_sum(close, 8) / 8) - ts_std_dev(close, 8))) ? 1 : (((1 < (volume / adv20)) || ((volume / adv20) == 1)) ? 1 : (-1 * 1))))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:34:25-04:00,1.11,0.53,0.3079,0.069,0.0555,0.000448
+9qaR8bVV,UNSUBMITTED,"(-1 * rank(((ts_std_dev(abs((close - open)), 5) + (close - open)) + ts_corr(close, open, 10))))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:30:15-04:00,0.7,0.33,0.2536,0.0552,0.1689,0.000435
+blo9xeWZ,UNSUBMITTED,"(((-1 * rank(ts_rank(close, 10))) * rank(ts_delta(ts_delta(close, 1), 1))) * rank(ts_rank((volume / adv20), 5)))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:26:07-04:00,1.08,0.53,0.3617,0.0879,0.1086,0.000486
+j29gVAoj,UNSUBMITTED,"(-1 * ts_sum(rank(ts_corr(rank(high), rank(volume), 3)), 3))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:21:13-04:00,0.47,0.13,0.2496,0.0196,0.1421,0.000157
+mLrXKb92,UNSUBMITTED,"((-1 * rank(ts_delta(returns, 3))) * ts_corr(open, volume, 10))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:19:28-04:00,0.89,0.4,0.2109,0.0428,0.0675,0.000406
+9qaRGKp1,UNSUBMITTED,"(sign(ts_delta(volume, 1)) * (-1 * ts_delta(close, 1)))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:17:03-04:00,1.0,0.41,0.385,0.0662,0.1376,0.000344
+pwV7Wma3,UNSUBMITTED,"((adv20 < volume) ? ((-1 * ts_rank(abs(ts_delta(close, 7)), 60)) * sign(ts_delta(close, 7))) : (-1 * 1))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:13:56-04:00,1.26,0.68,0.2647,0.0772,0.059,0.000583
+1YagWl16,UNSUBMITTED,"(rank((open - (ts_sum(vwap, 10) / 10))) * (-1 * abs(rank((close - vwap)))))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:09:43-04:00,1.2,0.76,0.2452,0.0975,0.078,0.000796
+9qaRxNeq,UNSUBMITTED,"(-1 * ts_corr(rank(ts_delta(log(volume), 2)), rank(((close - open) / open)), 6))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T16:00:04-04:00,0.27,0.05,0.2132,0.0081,0.0521,7.6e-05
+j29gYdVo,UNSUBMITTED,"(-1 * ts_corr(open, volume, 10))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T15:51:57-04:00,0.85,0.39,0.1875,0.0403,0.0726,0.000429
+d5EQK6xJ,UNSUBMITTED,"(-1 * ts_corr(rank(open), rank(volume), 10))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T15:45:48-04:00,0.54,0.17,0.1924,0.0188,0.05,0.000195
+xAPn1n3g,UNSUBMITTED,"ts_corr(close, open, 10)",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T15:40:17-04:00,0.82,0.38,0.1838,0.0398,0.0728,0.000433
+KPXLmamk,UNSUBMITTED,"(-1 * Ts_Rank(rank(low), 9))",USA,TOP3000,1,SUBINDUSTRY,2026-05-03T15:36:53-04:00,0.75,0.43,0.2232,0.0727,0.1157,0.000651
+pwzqVjEX,UNSUBMITTED,-rank(ebit / capex),USA,TOP3000,1,INDUSTRY,2026-03-25T03:12:45-04:00,-0.1,-0.03,0.0121,-0.0128,0.5943,-0.002113
+1YmqaLlM,UNSUBMITTED,"buzz = ts_backfill(-vec_sum(scl12_alltype_buzzvec), 20); ts_av_diff(buzz, 60)",USA,TOP3000,1,INDUSTRY,2026-03-25T03:10:52-04:00,0.54,0.17,0.4535,0.0465,0.2716,0.000205
+rKz1JYX3,UNSUBMITTED,"buzz = ts_backfill(-vec_sum(scl12_alltype_buzzvec), 20); ts_av_diff(buzz, 60)",USA,TOP3000,1,SECTOR,2026-03-25T03:08:56-04:00,0.56,0.19,0.4467,0.0502,0.2813,0.000225
+MP8j8z8k,UNSUBMITTED,"TS_mean(fn_oth_income_loss_fx_transaction_and_tax_translation_adj_a, 180)",USA,TOP3000,1,INDUSTRY,2026-03-25T02:58:46-04:00,0.42,0.19,0.0097,0.0251,0.1043,0.00517
+A1aRMQLe,UNSUBMITTED,"ts_rank(operating_income,252)",USA,TOP3000,1,INDUSTRY,2026-03-25T01:52:24-04:00,0.82,0.5,0.0416,0.0459,0.1295,0.002204
+akPrZGrR,UNSUBMITTED,"(rank(ts_arg_max(signed_power(((returns < 0) ? ts_std_dev(returns, 20) : close), 2.), 5)) - 0.5)",USA,TOP3000,1,INDUSTRY,2026-03-25T01:45:34-04:00,1.72,0.59,0.9347,0.1114,0.0779,0.000238
+kqmxr3mg,UNSUBMITTED,"(sign(ts_delta(volume, 1)) * (-1 * ts_delta(close, 1))) ",USA,TOP3000,1,INDUSTRY,2026-03-25T01:42:35-04:00,0.92,0.17,1.4001,0.0498,0.1011,7.1e-05
+omz151Yb,UNSUBMITTED,"group_neutralize(multiply(rank(-returns), rank(volume/adv20)), sector)",USA,TOPSP500,1,SECTOR,2026-03-25T01:38:48-04:00,1.24,0.42,1.1776,0.1372,0.1051,0.000233
+YPkjrvjW,UNSUBMITTED,"group_neutralize(multiply(rank(-returns), rank(volume/adv20)), sector)",USA,TOP500,1,INDUSTRY,2026-03-25T01:34:49-04:00,1.2,0.38,1.1994,0.1205,0.1012,0.000201
+pwE9k6WX,UNSUBMITTED,"group_neutralize(multiply(rank(-returns), rank(volume/adv20)), sector)",USA,TOP3000,1,SECTOR,2026-03-24T23:56:01-04:00,1.64,0.59,1.1701,0.1521,0.0948,0.00026
+E5b9Ywmr,UNSUBMITTED,"group_neutralize(multiply(rank(-returns), rank(volume/adv20)), sector)",USA,TOP3000,1,MARKET,2026-03-24T15:45:54-04:00,1.64,0.59,1.1701,0.1521,0.0948,0.00026
+9qKNb6Xd,UNSUBMITTED,"group_neutralize(multiply(rank(-returns), rank(volume/adv20)), sector)",USA,TOP3000,1,SUBINDUSTRY,2026-03-24T15:44:01-04:00,1.85,0.61,1.214,0.1322,0.0727,0.000218
+gJKnwEZv,UNSUBMITTED,"group_neutralize(multiply(rank(-returns), rank(volume/adv20)), sector)",USA,TOP3000,1,INDUSTRY,2026-03-24T15:41:37-04:00,1.76,0.61,1.1875,0.1428,0.0737,0.00024
+XgLdwaNX,UNSUBMITTED,"multiply(rank(-ts_sum(returns, 5)), rank(volume / adv20))",USA,TOP3000,1,INDUSTRY,2026-03-24T15:35:29-04:00,1.68,0.74,0.8182,0.159,0.0929,0.000389
+6X15PwoK,UNSUBMITTED,"multiply(rank(-ts_sum(returns, 5)), rank(volume / adv20))",USA,TOP3000,1,INDUSTRY,2026-03-24T15:32:42-04:00,1.31,0.81,0.3378,0.1288,0.093,0.000762
+KP6WYqqp,UNSUBMITTED,"multiply(rank(-ts_sum(returns, 5)), rank(volume / adv20))",USA,TOP3000,1,INDUSTRY,2026-03-24T15:30:13-04:00,1.5,0.88,0.44,0.1512,0.1,0.000687
+pwE9QMgq,UNSUBMITTED,"multiply(rank(-returns),
+rank(volume/adv20), filter=True)",USA,TOP3000,1,INDUSTRY,2026-03-24T15:23:19-04:00,1.96,1.02,0.6252,0.1697,0.0658,0.000543
+O0klKxoR,UNSUBMITTED,"multiply(rank(-returns),
+rank(volume/adv20), filter=True)",USA,TOP3000,1,INDUSTRY,2026-03-24T15:20:10-04:00,1.74,0.6,1.1872,0.1419,0.0737,0.000239
+P06RXe7p,UNSUBMITTED,"quantile(ts_rank(pretax_income, 240))",USA,TOP3000,1,INDUSTRY,2026-03-24T02:07:51-04:00,0.58,0.27,0.0554,0.0279,0.1053,0.001009
+E5bja8xP,UNSUBMITTED,"ts_backfill(vec_avg(nws12_prez_4l), 400)",USA,TOP3000,1,INDUSTRY,2026-03-24T02:03:46-04:00,0.94,0.47,0.0402,0.031,0.0477,0.001544
+JjmAXxL2,UNSUBMITTED,"ts_backfill(vec_avg(nws12_prez_4l), 800)",USA,TOP3000,1,INDUSTRY,2026-03-24T02:01:57-04:00,0.93,0.45,0.0459,0.0297,0.0504,0.001292
+Gr628vax,UNSUBMITTED,"avg_news = vec_avg(nws12_afterhsz_sl); 
+rank(ts_sum(avg_news, 63)) > 0.5 ? 1 : rank(-ts_delta(close, 2))",USA,TOP3000,1,MARKET,2026-03-24T01:58:27-04:00,1.72,1.05,0.2424,0.091,0.0609,0.000751
+e7KYKPzp,UNSUBMITTED,"avg_news = vec_avg(nws12_afterhsz_sl); 
+rank(ts_sum(avg_news, 42)) > 0.618 ? 1 : rank(-ts_delta(close, 2))",USA,TOP3000,1,MARKET,2026-03-24T01:55:35-04:00,1.8,0.95,0.438,0.1226,0.0786,0.00056
+qMdad7LO,UNSUBMITTED,"avg_news = vec_avg(nws12_afterhsz_sl); 
+rank(ts_sum(avg_news, 42)) > 0.618 ? 1 : rank(-ts_delta(close, 2))",USA,TOP3000,1,INDUSTRY,2026-03-24T01:54:02-04:00,1.99,0.79,0.579,0.0902,0.058,0.000312
+j2XpXZmW,UNSUBMITTED,"avg_news = vec_avg(nws12_afterhsz_sl); 
+rank(ts_sum(avg_news, 60)) > 0.5 ? 1 : rank(-ts_delta(close, 2))",USA,TOP3000,1,INDUSTRY,2026-03-24T01:51:51-04:00,2.09,0.84,0.511,0.0832,0.0396,0.000325
+1YL86AVz,UNSUBMITTED,"Ts_rank(fnd6_fopo/debt_lt, 345) ",USA,TOP3000,1,INDUSTRY,2026-03-24T01:28:02-04:00,1.28,0.62,0.0332,0.0292,0.029,0.00176
+kqXMmrJg,ACTIVE,"trade_when(pcr_oi_270 < 1,(implied_volatility_call_270 -implied_volatility_put_270), -1)",USA,TOP3000,1,INDUSTRY,2026-03-22T23:50:24-04:00,2.41,1.95,0.3032,0.1986,0.0618,0.00131
+Jjmkmr3j,UNSUBMITTED,"trade_when(pcr_oi_270 < 1,(implied_volatility_call_270 -implied_volatility_put_270), -1)",USA,TOP3000,1,INDUSTRY,2026-03-22T23:45:36-04:00,2.47,1.37,0.6371,0.1955,0.0479,0.000614
+3qxOxb3P,UNSUBMITTED,"ts_mean(fn_oth_income_loss_fx_transaction_and_tax_translation_adj_a, 300)",USA,TOP3000,1,INDUSTRY,2026-03-22T23:31:49-04:00,0.85,0.54,0.009,0.0509,0.0967,0.011246
+6X1Q3AQY,UNSUBMITTED,"ts_mean(fn_oth_income_loss_fx_transaction_and_tax_translation_adj_a, 160)",USA,TOP3000,1,INDUSTRY,2026-03-22T23:23:17-04:00,0.37,0.16,0.0098,0.0222,0.1025,0.004538
+QPjKA0wW,ACTIVE,"avg_news = vec_avg(nws12_afterhsz_sl);rank(ts_sum(avg_news, 42)) > 0.5 ? 1 : rank(-ts_delta(close, 2))",USA,TOP3000,1,SECTOR,2026-03-19T00:24:12-04:00,1.83,1.17,0.1656,0.0678,0.0339,0.000819
+6X1KQa9P,UNSUBMITTED,"avg_news = vec_avg(nws12_afterhsz_sl);rank(ts_sum(avg_news, 60)) > 0.5 ? 1 : rank(-ts_delta(close, 2))",USA,TOP3000,1,SECTOR,2026-03-19T00:19:55-04:00,1.81,1.19,0.1512,0.0652,0.0341,0.000863
+mLA6l1X5,ACTIVE,"avg_news = vec_avg(nws12_afterhsz_sl);rank(ts_sum(avg_news, 60)) > 0.5 ? 1 : rank(-ts_delta(close, 2))",USA,TOP3000,1,MARKET,2026-03-19T00:11:12-04:00,1.96,1.01,0.4348,0.1157,0.0465,0.000532
+Gr6O7gqP,UNSUBMITTED,"avg_news = vec_avg(nws12_afterhsz_sl);rank(ts_sum(avg_news, 60)) > 0.5 ? 1 : rank(-ts_delta(close, 2))",USA,TOP3000,1,MARKET,2026-03-19T00:08:03-04:00,1.64,1.16,0.1439,0.0717,0.0365,0.000997
+N16V2rOq,UNSUBMITTED,"avg_news = vec_avg(nws12_afterhsz_sl);rank(ts_sum(avg_news, 60)) > 0.5 ? 1 : rank(-ts_delta(close, 2))",USA,TOP3000,1,MARKET,2026-03-19T00:05:06-04:00,1.96,1.01,0.4348,0.1157,0.0465,0.000532
+LL6NZjAe,UNSUBMITTED,"// 1. Calculate the raw drop
+drop = (vwap - close) / close;
+
+// 2. Use scale() to capture the magnitude of the drop and the trend
+// multiplying them naturally penalizes assets with weak signals in either
+alpha_raw = scale(ts_mean(drop, 3)) * scale(ts_arg_max(close, 60));
+
+// 3. Decay the scaled output
+ts_decay_linear(alpha_raw, 6)",USA,TOP3000,1,MARKET,2026-03-18T10:19:56-04:00,0.81,0.43,0.4426,0.1256,0.2957,0.000568
+d5mbbYRj,UNSUBMITTED,"// 1. Calculate the raw drop
+drop = (vwap - close) / close;
+
+// 2. Use scale() to capture the magnitude of the drop and the trend
+// multiplying them naturally penalizes assets with weak signals in either
+alpha_raw = scale(ts_mean(drop, 3)) * scale(ts_arg_max(close, 60));
+
+// 3. Decay the scaled output
+ts_decay_linear(alpha_raw, 6)",USA,TOP3000,1,MARKET,2026-03-18T10:16:27-04:00,0.81,0.43,0.4426,0.1256,0.2957,0.000568
+78QNN11Q,UNSUBMITTED,"// 1. Calculate the raw drop
+drop = (vwap - close) / close;
+
+// 2. Use scale() to capture the magnitude of the drop and the trend
+// multiplying them naturally penalizes assets with weak signals in either
+alpha_raw = scale(ts_mean(drop, 3)) * scale(ts_arg_max(close, 60));
+
+// 3. Decay the scaled output
+ts_decay_linear(alpha_raw, 6)",USA,TOP3000,1,MARKET,2026-03-18T10:14:06-04:00,0.81,0.43,0.4426,0.1256,0.2957,0.000568
+N16aaowg,UNSUBMITTED,"// 1. Weight the intraday drop by relative volume to isolate conviction moves
+conviction_drop = ((vwap - close) / close) * (volume / adv20);
+smoothed_decline = ts_mean(conviction_drop, 3);
+
+// 2. Days since max
+days_since_max = ts_arg_max(close, 60);
+
+// 3. Combine
+alpha_raw = rank(smoothed_decline) - rank(days_since_max);
+
+// 4. Smooth with a 7-day linear decay
+ts_decay_linear(rank(alpha_raw), 7)",USA,TOP3000,1,MARKET,2026-03-18T10:11:12-04:00,0.17,0.05,0.2458,0.0189,0.1696,0.000154
+A1bN0AQE,UNSUBMITTED,"// 1. Sector-neutralized pullback
+raw_drop = (vwap - close) / close;
+neutral_decline = group_neutralize(ts_mean(raw_drop, 3), subindustry);
+
+// 2. Days since max
+days_since_max = ts_arg_max(close, 60);
+
+// 3. Combine
+alpha_raw = rank(neutral_decline) - rank(days_since_max);
+
+// 4. Smooth
+ts_decay_linear(rank(alpha_raw), 6)",USA,TOP3000,1,MARKET,2026-03-18T10:09:07-04:00,-0.08,-0.01,0.2653,-0.0089,0.2171,-6.7e-05
+6X1jrG3P,UNSUBMITTED,"// 1. Smooth the decline metric
+smoothed_decline = ts_mean((vwap - close) / close, 3);
+
+// 2. Un-ranked days since max (we'll rank the final combination)
+days_since_max = ts_arg_max(close, 60);
+
+// 3. Subtract ranks instead of dividing to prevent extreme outliers
+alpha_raw = rank(smoothed_decline) - rank(days_since_max);
+
+// 4. Bump decay to 8 to crush turnover further (targets ~30-35% turnover)
+ts_decay_linear(rank(alpha_raw), 8)",USA,TOP3000,1,MARKET,2026-03-18T10:06:36-04:00,0.16,0.04,0.2256,0.0177,0.1631,0.000157
+npodKpG3,UNSUBMITTED,"// 1. Smooth the decline metric to reduce noise
+smoothed_decline = ts_mean((vwap - close) / close, 3);
+
+// 2. Use a longer lookback for the price peak to stabilize the rank
+rel_days_since_max = rank(ts_arg_max(close, 60));
+
+// 3. Combine and apply a global decay to kill turnover
+alpha_raw = smoothed_decline / (rel_days_since_max + 1);
+ts_decay_linear(rank(alpha_raw), 5)",USA,TOP3000,1,MARKET,2026-03-18T10:00:10-04:00,1.5,0.91,0.4673,0.172,0.1222,0.000736
+E5bpl82J,UNSUBMITTED,"// 1. Smooth the decline metric to reduce noise
+smoothed_decline = ts_mean((vwap - close) / close, 3);
+
+// 2. Use a longer lookback for the price peak to stabilize the rank
+rel_days_since_max = rank(ts_arg_max(close, 60));
+
+// 3. Combine and apply a global decay to kill turnover
+alpha_raw = smoothed_decline / (rel_days_since_max + 1);
+ts_decay_linear(rank(alpha_raw), 5)",USA,TOP3000,1,SUBINDUSTRY,2026-03-18T09:57:29-04:00,0.86,0.42,0.2518,0.0603,0.1014,0.000479
+gJKbjMmg,UNSUBMITTED,"// 1. Smooth the decline metric to reduce noise
+smoothed_decline = ts_mean((vwap - close) / close, 3);
+
+// 2. Use a longer lookback for the price peak to stabilize the rank
+rel_days_since_max = rank(ts_arg_max(close, 60));
+
+// 3. Combine and apply a global decay to kill turnover
+alpha_raw = smoothed_decline / (rel_days_since_max + 1);
+ts_decay_linear(rank(alpha_raw), 5)",USA,TOP3000,1,INDUSTRY,2026-03-18T09:54:51-04:00,0.83,0.43,0.2513,0.0663,0.1154,0.000528
+589zloOn,UNSUBMITTED,"// 1. Smooth the decline metric to reduce noise
+smoothed_decline = ts_mean((vwap - close) / close, 3);
+
+// 2. Use a longer lookback for the price peak to stabilize the rank
+rel_days_since_max = rank(ts_arg_max(close, 60));
+
+// 3. Combine and apply a global decay to kill turnover
+alpha_raw = smoothed_decline / (rel_days_since_max + 1);
+ts_decay_linear(rank(alpha_raw), 5)",USA,TOP3000,1,INDUSTRY,2026-03-18T09:51:33-04:00,1.42,0.71,0.4674,0.1175,0.0707,0.000503
+A1bNGZqQ,UNSUBMITTED,"// 1. Smooth the decline metric to reduce noise
+smoothed_decline = ts_mean((vwap - close) / close, 3);
+
+// 2. Use a longer lookback for the price peak to stabilize the rank
+rel_days_since_max = rank(ts_arg_max(close, 60));
+
+// 3. Combine and apply a global decay to kill turnover
+alpha_raw = smoothed_decline / (rel_days_since_max + 1);
+ts_decay_linear(rank(alpha_raw), 5)",USA,TOP3000,1,SUBINDUSTRY,2026-03-18T09:41:36-04:00,1.04,0.46,0.3712,0.0732,0.1122,0.000394
+omvLgkzb,UNSUBMITTED,"// 1. Smooth the decline metric to reduce noise
+smoothed_decline = ts_mean((vwap - close) / close, 3);
+
+// 2. Use a longer lookback for the price peak to stabilize the rank
+rel_days_since_max = rank(ts_arg_max(close, 60));
+
+// 3. Combine and apply a global decay to kill turnover
+alpha_raw = smoothed_decline / (rel_days_since_max + 1);
+ts_decay_linear(rank(alpha_raw), 5)",USA,TOP3000,1,SUBINDUSTRY,2026-03-18T09:38:59-04:00,1.45,0.69,0.4691,0.1056,0.0676,0.00045
+zqj8RR9K,UNSUBMITTED,"// 1. Smooth the decline metric to reduce noise
+smoothed_decline = ts_mean((vwap - close) / close, 3);
+
+// 2. Use a longer lookback for the price peak to stabilize the rank
+rel_days_since_max = rank(ts_arg_max(close, 60));
+
+// 3. Combine and apply a global decay to kill turnover
+alpha_raw = smoothed_decline / (rel_days_since_max + 1);
+ts_decay_linear(rank(alpha_raw), 5)",USA,TOP3000,1,SUBINDUSTRY,2026-03-18T09:35:43-04:00,1.45,0.69,0.4691,0.1056,0.0676,0.00045
+le2v3qr8,UNSUBMITTED,"// 1. Smooth the decline metric to reduce noise
+smoothed_decline = ts_mean((vwap - close) / close, 3);
+
+// 2. Use a longer lookback for the price peak to stabilize the rank
+rel_days_since_max = rank(ts_arg_max(close, 60));
+
+// 3. Combine and apply a global decay to kill turnover
+alpha_raw = smoothed_decline / (rel_days_since_max + 1);
+ts_decay_linear(rank(alpha_raw), 5)",USA,TOP3000,1,INDUSTRY,2026-03-18T09:31:50-04:00,1.42,0.71,0.4674,0.118,0.0707,0.000505
+A1bNPzWg,UNSUBMITTED,"rel_days_since_max = rank(ts_arg_max(close, 30));
+decline_pct = (vwap - close) / close;
+decline_pct / min(ts_decay_linear(rel_days_since_max, 1), 0.15)
+",USA,TOP3000,1,INDUSTRY,2026-03-18T09:28:35-04:00,1.91,0.71,1.4468,0.2023,0.1094,0.00028
+vR9kYwvG,UNSUBMITTED,"ts_decay_linear(group_neutralize(rank(signed_power(group_rank((vwap - close) / vwap, subindustry), 2)) * rank((volume - adv20) / adv20), subindustry), 12) * rank(1 / ts_std_dev(returns, 20))",USA,TOP3000,1,MARKET,2026-03-18T04:08:06-04:00,1.89,0.84,0.3806,0.0743,0.0337,0.00039
+E5bvQGkP,UNSUBMITTED,"ts_decay_linear(group_neutralize(rank(signed_power(group_rank((vwap - close) / vwap, subindustry), 2)) * rank((volume - adv20) / adv20), subindustry), 12) * rank(1 / ts_std_dev(returns, 20))",USA,TOP1000,1,MARKET,2026-03-18T04:03:07-04:00,1.73,0.72,0.3987,0.0699,0.0378,0.00035
+npoKaVZq,UNSUBMITTED,"ts_decay_linear(group_neutralize(rank(signed_power(group_rank((vwap - close) / vwap, subindustry), 2)) * rank((volume - adv20) / adv20), subindustry), 12) * rank(1 / ts_std_dev(returns, 20))",USA,TOP1000,1,INDUSTRY,2026-03-18T03:59:38-04:00,1.68,0.71,0.3992,0.0722,0.0352,0.000362
+QPj3v0XX,UNSUBMITTED,"ts_decay_linear(group_neutralize(rank(signed_power(group_rank((vwap - close) / vwap, subindustry), 2)) * rank((volume - adv20) / adv20), subindustry), 12) * rank(1 / ts_std_dev(returns, 20))",USA,TOP500,1,INDUSTRY,2026-03-18T03:54:54-04:00,1.27,0.49,0.3902,0.0578,0.0537,0.000296
+e7K3RdQM,UNSUBMITTED,"# 1. Manual Residual Approximation
+# We use ts_corr as a proxy for the regression component
+# Residual = Returns - (Correlation * Returns_Volatility / Volume_Volatility * Volume)
+# For Alpha ranking, -ts_corr(returns, rank(volume), 20) isolates the 'reversion' 
+# away from volume-driven moves.
+res_rev = -ts_corr(returns, rank(volume), 20);
+
+# 2. Multi-Factor Core
+# Standardizing by subindustry to remove group bias
+core_signal = group_zscore(res_rev, subindustry) * ts_rank(close, 250) * ts_rank(volume/adv20, 20);
+
+# 3. Soft Selection (Non-linear weighting)
+# Power(rank, 2) creates the 'convexity' needed for high Margin
+scaled_signal = power(rank(core_signal), 2);
+
+# 4. Final Execution Layer
+# Applying Neutralization and then Decay
+neutral_signal = group_neutralize(scaled_signal, subindustry);
+final_alpha = ts_decay_linear(neutral_signal, 15);
+
+# 5. Optional: Humpdecay (If your environment supports it as a wrapper)
+# If humpdecay also gives an error, remove it; ts_decay_linear is the priority.
+final_alpha",USA,TOP3000,1,INDUSTRY,2026-03-17T04:48:20-04:00,0.21,0.05,0.1248,0.0075,0.08,0.00012
+qMdNoqbv,UNSUBMITTED,"# 1. Technical Kernel
+# Reversion normalized by 10-day volatility
+reversion = group_zscore((vwap - close) / ts_std_dev(returns, 10), subindustry);
+
+# 2. Defensive Filter (Quality/Trend)
+# Bypassing complex gates with a simple 250-day relative rank
+quality_filter = ts_rank(close, 250);
+
+# 3. Volume Intensity (The Sharpe Booster for 2020-2021)
+# Only high-volume reversals are statistically significant
+volume_confirmation = ts_rank(volume / adv20, 20);
+
+# 4. Combined Signal
+# Multiplying ensures all conditions must be 'decent' for a high weight
+combined = reversion * quality_filter * volume_confirmation;
+
+# 5. Tight Selection (Top 1.5% for high Margin)
+# Increasing 'pickiness' to improve Sharpe and Margin
+selection = if_else(rank(combined) > 0.985, 1, if_else(rank(combined) < 0.015, -1, 0));
+
+# 6. Smooth for Fitness (Targeting Turnover < 25%)
+# 22-day decay is very stable for the Fitness formula
+ts_decay_linear(group_neutralize(selection, subindustry), 22) * rank(1 / ts_std_dev(returns, 20))",USA,TOP3000,1,INDUSTRY,2026-03-17T04:37:25-04:00,1.55,0.63,0.2937,0.0491,0.0464,0.000334
+0mdpl2j8,UNSUBMITTED,"# 1. Intra-day Deviation normalized by Volatility
+# (Lowering the lookback to 10 for faster reaction to Sharpe-rich moves)
+dist = (vwap - close) / ts_std_dev(returns, 10);
+
+# 2. Add an ""Internal Strength"" check (The Sharpe Driver)
+# We only want to buy if the stock is 'cheap' but the intra-day VWAP 
+# is actually trending UP relative to yesterday (a sign of institutional accumulation)
+intra_strength = vwap / ts_delay(vwap, 1);
+
+# 3. Combine Reversion with Strength
+# We use signed_power to punish weak signals and reward the strongest 1%
+core_signal = signed_power(group_zscore(dist, subindustry), 2) * intra_strength;
+
+# 4. Use a 'Triple-Barrier' style Rank
+# We only take the absolute best (0.98) to keep Sharpe high
+high_conviction = if_else(rank(core_signal) > 0.98, 1, if_else(rank(core_signal) < 0.02, -1, 0));
+
+# 5. Heavy Neutralization (Factor Neutrality)
+# Neutralizing against 'size' (cap) is the secret to high Sharpe in the IQC
+alpha_neutral = group_neutralize(high_conviction, subindustry);
+
+# 6. Final Smoothing and Decay
+# A 15-day decay is the 'Golden Ratio' for balancing Sharpe and Turnover
+ts_decay_linear(alpha_neutral, 15) * rank(1 / ts_std_dev(returns, 20))",USA,TOP3000,1,INDUSTRY,2026-03-17T04:25:58-04:00,1.38,0.51,0.3777,0.0511,0.0484,0.000271
+QPjGJKKp,UNSUBMITTED,"# 1. Core Reversion (Volatility Adjusted)
+reversion = group_zscore((vwap - close) / ts_std_dev(returns, 20), industry);
+
+# 2. Soft Trend Filter (Continuous instead of Binary)
+# Using ts_rank as a weight multiplier (0 to 1 scale)
+trend_weight = ts_rank(close, 250);
+
+# 3. Volume Intensity
+# We want to trade more when volume is high relative to its own history
+volume_intensity = ts_rank(volume / adv20, 20);
+
+# 4. Combine signals: Trend * Reversion * Volume
+# This ensures we take the biggest bets when the trend is okay AND volume is surging
+combined_signal = reversion * trend_weight * volume_intensity;
+
+# 5. Extract Extremes and Smooth (The Turnover Killers)
+# We use a tighter rank (0.97) to increase Margin
+conviction = if_else(rank(combined_signal) > 0.97, 1, if_else(rank(combined_signal) < 0.03, -1, 0));
+
+# Final Smoothing (22 days to squeeze Turnover even lower)
+ts_decay_linear(group_neutralize(conviction, industry), 22) * rank(1 / ts_std_dev(returns, 60))",USA,TOP3000,1,INDUSTRY,2026-03-17T04:23:34-04:00,1.37,0.58,0.3025,0.0549,0.0562,0.000363
+e7K3pdAM,UNSUBMITTED,"# 1. Volatility-Adjusted Reversion
+# Normalizes the price gap by the stock's recent volatility
+reversion_signal = group_zscore((vwap - close) / ts_std_dev(returns, 20), industry);
+
+# 2. Trend Filter (Bypassing ts_max/ts_highest)
+# We use ts_rank: If ts_rank is 0.1, the price is near the 1-year low.
+# We only want to buy if the stock isn't in the bottom 20% of its yearly range.
+trend_gate = ts_rank(close, 250);
+
+# 3. Gating Logic
+# Only allow the signal if the stock isn't a 'falling knife' (trend_gate > 0.2)
+gated_signal = if_else(trend_gate > 0.2, reversion_signal, 0);
+
+# 4. High-Conviction Selection
+conviction_signal = if_else(rank(gated_signal) > 0.95, 1, if_else(rank(gated_signal) < 0.05, -1, 0));
+
+# 5. Smoothing & Risk Scaling
+ts_decay_linear(group_neutralize(conviction_signal, industry), 20) * rank(1 / ts_std_dev(returns, 40))",USA,TOP3000,1,INDUSTRY,2026-03-17T04:21:14-04:00,1.36,0.57,0.3409,0.06,0.0579,0.000352
+wp1aqorl,UNSUBMITTED,"# 1. Define the High-Conviction Signal
+raw_signal = group_zscore((vwap - close) / vwap, industry);
+
+# 2. Filter for Extremes (Your Return Driver)
+# We use a 0.95/0.05 cutoff to be even more selective
+conviction_signal = if_else(rank(raw_signal) > 0.95, 1, if_else(rank(raw_signal) < 0.05, -1, 0));
+
+# 3. Apply HEAVY Smoothing (The Turnover Killer)
+# Moving from a 5-day to a 20-day decay drastically reduces daily rebalancing
+smoothed_signal = ts_decay_linear(conviction_signal, 20);
+
+# 4. Final Neutralization and Risk Scaling
+group_neutralize(smoothed_signal, industry) * rank(1 / ts_std_dev(returns, 40))",USA,TOP3000,1,INDUSTRY,2026-03-17T04:15:08-04:00,1.39,0.72,0.2868,0.0767,0.0566,0.000535
+XgLoGloa,UNSUBMITTED,"# Focus on high-conviction reversion + Trend Protection
+# 1. We calculate the core reversion (Z-score)
+# 2. We filter for only extreme moves (Rank > 0.9)
+# 3. We ensure the stock isn't in a 1-year freefall
+
+alpha_core = group_zscore((vwap - close) / vwap, industry);
+
+refined_signal = if_else(
+    rank(alpha_core) > 0.90, 
+    alpha_core * rank(volume / adv20), 
+    if_else(rank(alpha_core) < 0.10, alpha_core * rank(volume / adv20), 0)
+);
+
+# Apply long-term trend filter and lower decay for responsiveness
+ts_decay_linear(
+    group_neutralize(refined_signal, industry), 
+    5
+) * rank(1 / ts_std_dev(returns, 20))",USA,TOP3000,1,INDUSTRY,2026-03-17T04:11:49-04:00,1.85,0.81,0.6954,0.133,0.0632,0.000382
+WjdA15Yj,UNSUBMITTED,"
+trade_when(
+    rank(volume / adv20) > 0.8, 
+    ts_decay_linear(
+        group_neutralize(
+            rank(signed_power(group_zscore((vwap - close) / vwap, subindustry), 3)), 
+            subindustry
+        ), 
+        10
+    ), 
+    -1
+) * rank(1 / ts_std_dev(returns, 60))",USA,TOP3000,1,INDUSTRY,2026-03-17T04:08:33-04:00,0.93,0.39,0.2273,0.0394,0.0478,0.000347
+QPjGPjqw,UNSUBMITTED,"ts_decay_linear(group_neutralize(signed_power(rank((vwap - close) / vwap) - 0.5, 2) * rank((volume - adv20) / adv20), subindustry), 20)",USA,TOP3000,1,INDUSTRY,2026-03-17T03:53:46-04:00,1.35,0.72,0.3685,0.1047,0.0745,0.000568
+88reM8nW,UNSUBMITTED,"ts_decay_linear(group_neutralize(rank(signed_power(group_rank((vwap - close) / vwap, subindustry), 2)) * rank((volume - adv20) / adv20), subindustry), 12) * rank(1 / ts_std_dev(returns, 20))",USA,TOP3000,1,INDUSTRY,2026-03-17T03:30:29-04:00,1.9,0.85,0.3809,0.0771,0.0438,0.000405
+3qxeNknQ,UNSUBMITTED,"ts_decay_linear(group_neutralize(rank(signed_power(group_rank((vwap - close) / vwap, subindustry), 2)) * rank((volume - adv20) / adv20), subindustry), 12) * rank(1 / ts_std_dev(returns, 20))",USA,TOP3000,1,INDUSTRY,2026-03-17T03:27:59-04:00,1.9,0.85,0.3809,0.077,0.0438,0.000404
+780R6YdQ,UNSUBMITTED,"ts_decay_linear(group_neutralize(rank(signed_power(group_rank((vwap - close) / vwap, subindustry), 2)) * rank((volume - adv20) / adv20), subindustry), 12) * rank(1 / ts_std_dev(returns, 20))",USA,TOP3000,1,INDUSTRY,2026-03-06T07:28:27-05:00,1.9,0.85,0.3809,0.0771,0.0438,0.000405
+E5YPv9X1,UNSUBMITTED,"ts_decay_linear(group_neutralize(group_rank(vwap - close, subindustry) * rank(volume / adv20), subindustry), 15) * rank(1 / ts_std_dev(log(high / low), 60))",USA,TOP3000,1,INDUSTRY,2026-03-06T07:10:32-05:00,1.92,0.85,0.3501,0.0685,0.0313,0.000391
+RRqw8Vpd,UNSUBMITTED,rank(capex) > 0.95,USA,TOP3000,1,INDUSTRY,2026-03-06T06:26:32-05:00,0.13,0.04,0.0105,0.0124,0.2408,0.002378
+KPqMLePx,UNSUBMITTED,"/*
+HYPOTHESIS: If the stock price of a company has increased over the last 2 days, it may decrease in the future (time series delta of closing price today and closing price 2 days ago).
+
+IMPLEMENTATION: If company A's stock price had increased twice as much as the stock price of another company B, the prices of both stocks may decrease in the future.  In this reversion example, stock A may not fall double stock B, though it may fall more than stock B (rank operator).
+
+HINT: Can different neutralizations and decay settings improve this signal? Under what neutralization would a reversion idea work best?
+*/
+
+rank(ts_decay_linear(((((rank((1 / close)) * volume) / ts_mean(volume, 20)) * ((high * rank((high - close))) / ts_mean(high, 4))) - rank((vwap - ts_delay(vwap, 6)))), 5)) * rank(1 / ts_std_dev(log(high/low), 20))",USA,TOP3000,1,INDUSTRY,2026-03-06T06:03:53-05:00,0.82,0.48,0.2464,0.084,0.1783,0.000682
+blV1N7k6,UNSUBMITTED,"/*
+HYPOTHESIS: If the stock price of a company has increased over the last 2 days, it may decrease in the future (time series delta of closing price today and closing price 2 days ago).
+
+IMPLEMENTATION: If company A's stock price had increased twice as much as the stock price of another company B, the prices of both stocks may decrease in the future.  In this reversion example, stock A may not fall double stock B, though it may fall more than stock B (rank operator).
+
+HINT: Can different neutralizations and decay settings improve this signal? Under what neutralization would a reversion idea work best?
+*/
+
+((((rank((1 / close)) * volume) / adv20) * ((high * rank((high - close))) / ts_mean(high, 4))) - rank((vwap - ts_delay(vwap, 6))))",USA,TOP3000,1,INDUSTRY,2026-03-06T05:46:13-05:00,1.09,0.58,0.4554,0.1282,0.121,0.000563
+XgPAYok5,UNSUBMITTED,"/*
+HYPOTHESIS: If the stock price of a company has increased over the last 2 days, it may decrease in the future (time series delta of closing price today and closing price 2 days ago).
+
+IMPLEMENTATION: If company A's stock price had increased twice as much as the stock price of another company B, the prices of both stocks may decrease in the future.  In this reversion example, stock A may not fall double stock B, though it may fall more than stock B (rank operator).
+
+HINT: Can different neutralizations and decay settings improve this signal? Under what neutralization would a reversion idea work best?
+*/
+
+rank( ts_zscore(sign(close - open) * volume, 20) ) - 0.5",USA,TOP3000,1,INDUSTRY,2026-03-06T05:30:50-05:00,-1.81,-0.64,0.8888,-0.1115,0.5736,-0.000251
+9qbO6kad,UNSUBMITTED,"/*
+HYPOTHESIS: If the stock price of a company has increased over the last 2 days, it may decrease in the future (time series delta of closing price today and closing price 2 days ago).
+
+IMPLEMENTATION: If company A's stock price had increased twice as much as the stock price of another company B, the prices of both stocks may decrease in the future.  In this reversion example, stock A may not fall double stock B, though it may fall more than stock B (rank operator).
+
+HINT: Can different neutralizations and decay settings improve this signal? Under what neutralization would a reversion idea work best?
+*/
+
+rank( ((sign(close - open) * volume) - ts_mean(sign(close - open) * volume, 100)) / ts_std_dev(sign(close - open) * volume, 100) ) - 0.5",USA,TOPSP500,1,INDUSTRY,2026-03-06T05:24:21-05:00,-1.49,-0.42,1.306,-0.1041,0.5324,-0.000159
+A8MlG0e,UNSUBMITTED,"rank(ts_rank(operating_income/cap, 252))",USA,TOP3000,1,INDUSTRY,2025-08-15T06:47:31-04:00,1.37,1.02,0.1424,0.079,0.0698,0.001109
+YoGvY2M,UNSUBMITTED,"rank(ts_rank(debt/equity, 252))",USA,TOP3000,1,INDUSTRY,2025-08-15T06:41:06-04:00,-0.46,-0.19,0.0499,-0.0206,0.2554,-0.000825
+o0MNwkJ,UNSUBMITTED,"rank(ts_rank(operating_income/cap, 252))",USA,TOP3000,1,INDUSTRY,2025-08-15T06:35:53-04:00,1.19,0.89,0.0838,0.0693,0.072,0.001655
+OXEZrWq,UNSUBMITTED,"zscore(debt/assets)
+",USA,TOP3000,1,INDUSTRY,2025-08-15T06:19:52-04:00,1.37,1.15,0.0241,0.0887,0.0611,0.007373
+Pmd3eXW,UNSUBMITTED,"zscore(debt/assets)
+",USA,TOP3000,1,SUBINDUSTRY,2025-08-15T06:16:25-04:00,1.39,1.12,0.0273,0.0809,0.05,0.005929

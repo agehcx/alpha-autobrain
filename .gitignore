@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Credentials / secrets
+.env
+~/.brain_credentials
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Output files
+results.csv
+pnl/
+
+# OS junk
+.DS_Store
+Thumbs.db
