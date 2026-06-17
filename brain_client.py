@@ -14,6 +14,12 @@ import json
 import os
 import time
 from getpass import getpass
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
 from typing import Any, Dict, List, Optional
 
 import requests

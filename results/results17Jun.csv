@@ -1,0 +1,397 @@
+index,expression,alpha_id,status,seconds,submitted,sharpe,fitness,turnover,returns,drawdown,margin,longCount,shortCount,error
+1,"rank(ts_mean(returns, 200) - ts_mean(returns, 10))",Vkpk3X7w,OK,258.1,below-threshold,0.32,0.14,0.1616,0.0328,0.1385,0.000406,1535,1536,
+1,"rank(ts_mean(returns, 200) - ts_mean(returns, 10))",,ERROR,1356.2,,,,,,,,,,"('Connection aborted.', OSError(49, ""Can't assign requested address""))"
+2,"-ts_rank(returns, 3)",zq9qRNrK,ERROR,180.7,,2.23,0.86,0.6466,0.0958,0.0444,0.000296,1534,1535,"submit_alpha failed [403]: {""is"":{""checks"":[{""name"":""LOW_SHARPE"",""result"":""PASS"",""limit"":1.25,""value"":2.23},{""name"":""LOW_FITNESS"",""result"":""FAIL"",""limit"":1.0,""value"":0.86},{""name"":""LOW_TURNOVER"",""result"":""PASS"",""limit"":0.01,""value"":0.6466},{""name"":""HIGH_TURNOVER"",""result"":""PASS"",""limit"":0.7,""value"":0.6466},{""name"":""CONCENTRATED_WEIGHT"",""result"":""PASS""},{""name"":""LOW_SUB_UNIVERSE_SHARPE"",""result"":""PASS"",""limit"":0.97,""value"":2.24},{""name"":""SELF_CORRELATION"",""result"":""PENDING""},{""name"":""MATCHES_COMPETITION"",""result"":""PASS"",""competitions"":[{""id"":""challenge"",""name"":""Challenge""},{""id"":""IQC2026S2"",""name"":""International Quant Championship 2026 Stage 2""}]}]}}"
+2,"-ts_rank(returns, 3)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+3,"-(close / ts_mean(close, 240) - 1)",mL8L5w25,OK,210.0,below-threshold,0.11,0.05,0.0404,0.0216,0.3523,0.001067,1577,1494,
+3,"-(close / ts_mean(close, 240) - 1)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+4,"-ts_std_dev(returns, 60)",VkpkGaWw,OK,191.7,below-threshold,0.5,0.44,0.0323,0.0986,0.568,0.006105,1844,1227,
+4,"-ts_std_dev(returns, 60)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+5,"-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 60), 60)",,ERROR,12.4,,,,,,,,,,"Simulation error: Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""3SNNe76E04QS9qAKG3V0UJM"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 45,
+    ""end"": 72,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+5,"-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 60), 60)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+6,"-ts_regression(returns, group_mean(returns, market), 120)",,ERROR,6.1,,,,,,,,,,"Simulation error: Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""1r6rhOcET5feaue3VGg0xak"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 24,
+    ""end"": 51,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+6,"-ts_regression(returns, group_mean(returns, market), 120)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+7,"-(close - ts_mean(close, 20)) / (ts_std_dev(close, 20) + 1e-6)",,ERROR,29.3,,,,,,,,,,"Simulation error: Unexpected character 'e' near ""e, 20) + 1e-6)"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""23mdoa1ZT4nN9sG15OquB0qk"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Unexpected character 'e' near \""e, 20) + 1e-6)\"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 58,
+    ""end"": 59,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+7,"-(close - ts_mean(close, 20)) / (ts_std_dev(close, 20) + 1e-6)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+8,"close / ts_max(high, 240)",,ERROR,11.5,,,,,,,,,,"Simulation error: Attempted to use inaccessible or unknown operator ""ts_max"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""32mdcWfVK4BRbAX9jrkKPi9"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Attempted to use inaccessible or unknown operator \""ts_max\"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 8,
+    ""end"": 25,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+8,"close / ts_max(high, 240)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+9,"ts_mean(abs(returns) / (volume * close + 1), 20)",e7Om7Eal,OK,109.5,below-threshold,-1.32,-1.78,0.0656,-0.2273,1.2645,-0.006934,963,2108,
+9,"ts_mean(abs(returns) / (volume * close + 1), 20)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+10,"rank(volume / ts_mean(volume, 20))",2r7M8r98,OK,138.1,below-threshold,0.92,0.39,0.2601,0.0458,0.1012,0.000353,1597,1473,
+10,"rank(volume / ts_mean(volume, 20))",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+11,"-ts_corr(rank(close), rank(volume), 10)",vRm8KR73,OK,164.2,below-threshold,0.7,0.27,0.1854,0.0282,0.0735,0.000304,1528,1538,
+11,"-ts_corr(rank(close), rank(volume), 10)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+12,"ts_mean(close, 12) / ts_mean(close, 50) - 1",JjpqMgke,OK,240.8,below-threshold,-0.42,-0.31,0.0745,-0.0674,0.4221,-0.00181,1533,1538,
+12,"ts_mean(close, 12) / ts_mean(close, 50) - 1",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+13,"ts_delta(ts_delta(close, 5), 5)",RRpMjAlg,OK,214.1,below-threshold,-0.94,-0.46,0.3589,-0.0874,0.5235,-0.000487,1536,1535,
+13,"ts_delta(ts_delta(close, 5), 5)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+14,"rank(open / ts_delay(close, 1) - 1)",RRpMjzm1,OK,91.1,below-threshold,0.36,0.09,0.4345,0.0295,0.1331,0.000136,1535,1536,
+14,"rank(open / ts_delay(close, 1) - 1)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+15,"-ts_mean((high - low) / close, 10)",QPaMZp3M,OK,106.9,below-threshold,0.62,0.68,0.0653,0.1522,0.7697,0.004659,1787,1284,
+15,"-ts_mean((high - low) / close, 10)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+16,"-ts_std_dev(min(returns, 0), 60)",78wWWWgx,OK,118.3,below-threshold,0.12,0.05,0.0333,0.0236,0.6183,0.001418,1815,1256,
+16,"-ts_std_dev(min(returns, 0), 60)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+17,-(close / vwap - 1),leVddzme,OK,100.7,below-threshold,1.1,0.6,0.4285,0.1286,0.2028,0.0006,1511,1557,
+17,-(close / vwap - 1),,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+18,"rank(ts_delay(ts_mean(returns, 5), 240))",58wxxwx1,OK,209.7,below-threshold,0.31,0.09,0.2296,0.0207,0.0962,0.00018,1442,1442,
+18,"rank(ts_delay(ts_mean(returns, 5), 240))",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+19,"-ts_max(returns, 20)",,ERROR,23.9,,,,,,,,,,"Simulation error: Attempted to use inaccessible or unknown operator ""ts_max"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""4py7LbF536cFd1hEQTbU4n"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Attempted to use inaccessible or unknown operator \""ts_max\"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 1,
+    ""end"": 20,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+19,"-ts_max(returns, 20)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+20,"group_neutralize(rank(ts_mean(returns, 200) - ts_mean(returns, 10)), subindustry)",rKoYYNwo,OK,106.7,below-threshold,0.32,0.15,0.1611,0.0331,0.1401,0.00041,1535,1536,
+20,"group_neutralize(rank(ts_mean(returns, 200) - ts_mean(returns, 10)), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+21,"group_neutralize(-ts_rank(returns, 3), subindustry)",Jjpwj6Vn,ERROR,185.2,,1.97,0.71,0.6562,0.0859,0.0448,0.000262,1535,1536,"submit_alpha failed [403]: {""is"":{""checks"":[{""name"":""LOW_SHARPE"",""result"":""PASS"",""limit"":1.25,""value"":1.97},{""name"":""LOW_FITNESS"",""result"":""FAIL"",""limit"":1.0,""value"":0.71},{""name"":""LOW_TURNOVER"",""result"":""PASS"",""limit"":0.01,""value"":0.6562},{""name"":""HIGH_TURNOVER"",""result"":""PASS"",""limit"":0.7,""value"":0.6562},{""name"":""CONCENTRATED_WEIGHT"",""result"":""PASS""},{""name"":""LOW_SUB_UNIVERSE_SHARPE"",""result"":""PASS"",""limit"":0.85,""value"":2.13},{""name"":""SELF_CORRELATION"",""result"":""PENDING""},{""name"":""MATCHES_COMPETITION"",""result"":""PASS"",""competitions"":[{""id"":""challenge"",""name"":""Challenge""},{""id"":""IQC2026S2"",""name"":""International Quant Championship 2026 Stage 2""}]}]}}"
+21,"group_neutralize(-ts_rank(returns, 3), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+22,"group_neutralize(-(close / ts_mean(close, 240) - 1), subindustry)",RRpMWzln,OK,145.5,below-threshold,0.12,0.05,0.0403,0.0238,0.3515,0.001179,1576,1495,
+22,"group_neutralize(-(close / ts_mean(close, 240) - 1), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+23,"group_neutralize(-ts_std_dev(returns, 60), subindustry)",zq9MK5AR,OK,210.0,below-threshold,0.5,0.45,0.0319,0.0993,0.5815,0.006232,1842,1229,
+23,"group_neutralize(-ts_std_dev(returns, 60), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+24,"group_neutralize(-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 60), 60), subindustry)",,ERROR,11.5,,,,,,,,,,"Simulation error: Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""1Azpqles14ZV9MzAQK0h1pb"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 62,
+    ""end"": 89,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+24,"group_neutralize(-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 60), 60), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+25,"group_neutralize(-ts_regression(returns, group_mean(returns, market), 120), subindustry)",,ERROR,6.3,,,,,,,,,,"Simulation error: Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""36Ey2zaVD53SbAUfpcFsBnr"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 41,
+    ""end"": 68,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+25,"group_neutralize(-ts_regression(returns, group_mean(returns, market), 120), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+26,"group_neutralize(-(close - ts_mean(close, 20)) / (ts_std_dev(close, 20) + 1e-6), subindustry)",,ERROR,6.5,,,,,,,,,,"Simulation error: Unexpected character 'e' near ""e, 20) + 1e-6), subi"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""1a5Hij5q74C7aov11swMUZV9"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Unexpected character 'e' near \""e, 20) + 1e-6), subi\"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 75,
+    ""end"": 76,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+26,"group_neutralize(-(close - ts_mean(close, 20)) / (ts_std_dev(close, 20) + 1e-6), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+27,"group_neutralize(close / ts_max(high, 240), subindustry)",,ERROR,11.5,,,,,,,,,,"Simulation error: Attempted to use inaccessible or unknown operator ""ts_max"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""1vZELWeFa4Fmbif11WcZEm3T"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Attempted to use inaccessible or unknown operator \""ts_max\"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 25,
+    ""end"": 42,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+27,"group_neutralize(close / ts_max(high, 240), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+28,"group_neutralize(ts_mean(abs(returns) / (volume * close + 1), 20), subindustry)",xAx6q0Mw,OK,226.6,below-threshold,-1.27,-1.67,0.0624,-0.2159,1.2361,-0.006922,966,2105,
+28,"group_neutralize(ts_mean(abs(returns) / (volume * close + 1), 20), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+29,"group_neutralize(rank(volume / ts_mean(volume, 20)), subindustry)",9qwvY6vq,OK,96.8,below-threshold,0.91,0.38,0.26,0.0456,0.1034,0.000351,1597,1474,
+29,"group_neutralize(rank(volume / ts_mean(volume, 20)), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+30,"group_neutralize(-ts_corr(rank(close), rank(volume), 10), subindustry)",omKp7qWl,OK,291.0,below-threshold,0.7,0.27,0.185,0.0281,0.0721,0.000304,1528,1538,
+30,"group_neutralize(-ts_corr(rank(close), rank(volume), 10), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+31,"group_neutralize(ts_mean(close, 12) / ts_mean(close, 50) - 1, subindustry)",QPaJMWXM,OK,157.1,below-threshold,-0.44,-0.33,0.0741,-0.0695,0.4318,-0.001877,1533,1539,
+31,"group_neutralize(ts_mean(close, 12) / ts_mean(close, 50) - 1, subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+32,"group_neutralize(ts_delta(ts_delta(close, 5), 5), subindustry)",GrwaPRRP,OK,112.8,below-threshold,-0.95,-0.48,0.3601,-0.0926,0.5362,-0.000514,1535,1536,
+32,"group_neutralize(ts_delta(ts_delta(close, 5), 5), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+33,"group_neutralize(rank(open / ts_delay(close, 1) - 1), subindustry)",wpRmmz5Y,OK,172.2,below-threshold,0.34,0.09,0.434,0.0273,0.1344,0.000126,1535,1536,
+33,"group_neutralize(rank(open / ts_delay(close, 1) - 1), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+34,"group_neutralize(-ts_mean((high - low) / close, 10), subindustry)",6Xw88Ed7,OK,83.1,below-threshold,0.59,0.64,0.0633,0.1455,0.7736,0.004595,1784,1287,
+34,"group_neutralize(-ts_mean((high - low) / close, 10), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+35,"group_neutralize(-ts_std_dev(min(returns, 0), 60), subindustry)",Vkp99mdb,OK,208.8,below-threshold,0.08,0.03,0.032,0.0149,0.5865,0.000933,1822,1250,
+35,"group_neutralize(-ts_std_dev(min(returns, 0), 60), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+36,"group_neutralize(-(close / vwap - 1), subindustry)",A1wWW2Eg,ERROR,157.3,,1.26,0.73,0.4439,0.1471,0.165,0.000663,1511,1557,"submit_alpha failed [403]: {""is"":{""checks"":[{""name"":""LOW_SHARPE"",""result"":""PASS"",""limit"":1.25,""value"":1.26},{""name"":""LOW_FITNESS"",""result"":""FAIL"",""limit"":1.0,""value"":0.73},{""name"":""LOW_TURNOVER"",""result"":""PASS"",""limit"":0.01,""value"":0.4439},{""name"":""HIGH_TURNOVER"",""result"":""PASS"",""limit"":0.7,""value"":0.4439},{""name"":""CONCENTRATED_WEIGHT"",""result"":""PASS""},{""name"":""LOW_SUB_UNIVERSE_SHARPE"",""result"":""FAIL"",""limit"":0.55,""value"":0.44},{""name"":""SELF_CORRELATION"",""result"":""PENDING""},{""name"":""MATCHES_COMPETITION"",""result"":""PASS"",""competitions"":[{""id"":""challenge"",""name"":""Challenge""},{""id"":""IQC2026S2"",""name"":""International Quant Championship 2026 Stage 2""}]}]}}"
+36,"group_neutralize(-(close / vwap - 1), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+37,"group_neutralize(rank(ts_delay(ts_mean(returns, 5), 240)), subindustry)",GrwaAEdx,OK,133.4,below-threshold,0.29,0.08,0.2291,0.0192,0.099,0.000168,1442,1442,
+37,"group_neutralize(rank(ts_delay(ts_mean(returns, 5), 240)), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+38,"group_neutralize(-ts_max(returns, 20), subindustry)",,ERROR,11.8,,,,,,,,,,"Simulation error: Attempted to use inaccessible or unknown operator ""ts_max"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""4ganIP3SJ4FMcou9qacDIU8"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Attempted to use inaccessible or unknown operator \""ts_max\"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 18,
+    ""end"": 37,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+38,"group_neutralize(-ts_max(returns, 20), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+39,"rank(ts_mean(returns, 200) - ts_mean(returns, 20))",d5xXAwWX,OK,228.4,below-threshold,0.48,0.29,0.1086,0.0471,0.1396,0.000868,1539,1532,
+39,"rank(ts_mean(returns, 200) - ts_mean(returns, 20))",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+40,"-ts_rank(returns, 5)",1Y79QdxJ,ERROR,239.2,,2.13,0.93,0.6525,0.1247,0.0485,0.000382,1536,1534,"submit_alpha failed [403]: {""is"":{""checks"":[{""name"":""LOW_SHARPE"",""result"":""PASS"",""limit"":1.25,""value"":2.13},{""name"":""LOW_FITNESS"",""result"":""FAIL"",""limit"":1.0,""value"":0.93},{""name"":""LOW_TURNOVER"",""result"":""PASS"",""limit"":0.01,""value"":0.6525},{""name"":""HIGH_TURNOVER"",""result"":""PASS"",""limit"":0.7,""value"":0.6525},{""name"":""CONCENTRATED_WEIGHT"",""result"":""PASS""},{""name"":""LOW_SUB_UNIVERSE_SHARPE"",""result"":""PASS"",""limit"":0.92,""value"":2.2},{""name"":""SELF_CORRELATION"",""result"":""PENDING""},{""name"":""MATCHES_COMPETITION"",""result"":""PASS"",""competitions"":[{""id"":""challenge"",""name"":""Challenge""},{""id"":""IQC2026S2"",""name"":""International Quant Championship 2026 Stage 2""}]}]}}"
+40,"-ts_rank(returns, 5)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+41,"-(close / ts_mean(close, 500) - 1)",JjpwZPME,OK,94.6,below-threshold,0.05,0.01,0.0309,0.0095,0.2997,0.000614,1598,1474,
+41,"-(close / ts_mean(close, 500) - 1)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+42,"-ts_std_dev(returns, 120)",58wboXlJ,OK,317.2,below-threshold,0.39,0.3,0.0232,0.0748,0.599,0.006442,1841,1230,
+42,"-ts_std_dev(returns, 120)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+43,"-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 120), 120)",,ERROR,28.9,,,,,,,,,,"Simulation error: Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""8pSpkgk3567chKxVPSW5PW"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 45,
+    ""end"": 72,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+43,"-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 120), 120)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+44,"-ts_regression(returns, group_mean(returns, market), 250)",,ERROR,6.4,,,,,,,,,,"Simulation error: Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""23cjeDeiy4libgoKAotsEMO"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 24,
+    ""end"": 51,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+44,"-ts_regression(returns, group_mean(returns, market), 250)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+45,"-(close - ts_mean(close, 40)) / (ts_std_dev(close, 40) + 1e-6)",,ERROR,61.1,,,,,,,,,,"Simulation error: Unexpected character 'e' near ""e, 40) + 1e-6)"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""g5oRi4vL4Qw8E5XP7e0Gkv"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Unexpected character 'e' near \""e, 40) + 1e-6)\"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 58,
+    ""end"": 59,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+45,"-(close - ts_mean(close, 40)) / (ts_std_dev(close, 40) + 1e-6)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+46,"ts_mean(abs(returns) / (volume * close + 1), 60)",N1pw968q,OK,96.1,below-threshold,-1.24,-1.73,0.0568,-0.243,1.3075,-0.008553,956,2116,
+46,"ts_mean(abs(returns) / (volume * close + 1), 60)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+47,"rank(volume / ts_mean(volume, 60))",O0pYaxxd,OK,138.6,below-threshold,1.16,0.64,0.1968,0.0607,0.0628,0.000617,1572,1498,
+47,"rank(volume / ts_mean(volume, 60))",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+48,"-ts_corr(rank(close), rank(volume), 20)",qMA1q79Z,OK,127.7,below-threshold,0.79,0.4,0.1341,0.0339,0.0797,0.000506,1530,1536,
+48,"-ts_corr(rank(close), rank(volume), 20)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+49,"ts_mean(close, 12) / ts_mean(close, 100) - 1",xAx6gWvn,OK,90.3,below-threshold,-0.35,-0.25,0.0508,-0.0624,0.3983,-0.002459,1522,1549,
+49,"ts_mean(close, 12) / ts_mean(close, 100) - 1",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+50,"ts_delta(ts_delta(close, 10), 10)",E5w7A1Or,OK,192.8,below-threshold,-0.16,-0.04,0.2205,-0.014,0.161,-0.000127,1529,1534,
+50,"ts_delta(ts_delta(close, 10), 10)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+51,"-ts_mean((high - low) / close, 20)",akdY3J5R,OK,110.4,below-threshold,0.61,0.67,0.0447,0.1518,0.7993,0.006788,1787,1285,
+51,"-ts_mean((high - low) / close, 20)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+52,"-ts_std_dev(min(returns, 0), 120)",KPb0RJKN,OK,328.2,below-threshold,0.04,0.01,0.0232,0.0074,0.6105,0.000638,1791,1280,
+52,"-ts_std_dev(min(returns, 0), 120)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+53,"rank(ts_delay(ts_mean(returns, 20), 240))",,ERROR,1269.4,,,,,,,,,,"('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+53,"rank(ts_delay(ts_mean(returns, 20), 240))",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+54,"group_neutralize(rank(ts_mean(returns, 200) - ts_mean(returns, 20)), subindustry)",d5xXebNE,OK,230.0,below-threshold,0.48,0.29,0.1083,0.0472,0.1393,0.000873,1539,1532,
+54,"group_neutralize(rank(ts_mean(returns, 200) - ts_mean(returns, 20)), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+55,"group_neutralize(-ts_rank(returns, 5), subindustry)",WjpqK3gN,ERROR,101.3,,1.96,0.82,0.6604,0.1165,0.0582,0.000353,1537,1534,"submit_alpha failed [403]: {""is"":{""checks"":[{""name"":""LOW_SHARPE"",""result"":""PASS"",""limit"":1.25,""value"":1.96},{""name"":""LOW_FITNESS"",""result"":""FAIL"",""limit"":1.0,""value"":0.82},{""name"":""LOW_TURNOVER"",""result"":""PASS"",""limit"":0.01,""value"":0.6604},{""name"":""HIGH_TURNOVER"",""result"":""PASS"",""limit"":0.7,""value"":0.6604},{""name"":""CONCENTRATED_WEIGHT"",""result"":""PASS""},{""name"":""LOW_SUB_UNIVERSE_SHARPE"",""result"":""PASS"",""limit"":0.85,""value"":2.09},{""name"":""SELF_CORRELATION"",""result"":""PENDING""},{""name"":""MATCHES_COMPETITION"",""result"":""PASS"",""competitions"":[{""id"":""challenge"",""name"":""Challenge""},{""id"":""IQC2026S2"",""name"":""International Quant Championship 2026 Stage 2""}]}]}}"
+55,"group_neutralize(-ts_rank(returns, 5), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+56,"group_neutralize(-(close / ts_mean(close, 500) - 1), subindustry)",MPpW9N5M,OK,124.8,below-threshold,0.06,0.02,0.0307,0.011,0.2986,0.000718,1598,1473,
+56,"group_neutralize(-(close / ts_mean(close, 500) - 1), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+57,"group_neutralize(-ts_std_dev(returns, 120), subindustry)",akdY22Px,OK,268.8,below-threshold,0.43,0.35,0.0232,0.0838,0.621,0.007237,1836,1235,
+57,"group_neutralize(-ts_std_dev(returns, 120), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+58,"group_neutralize(-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 120), 120), subindustry)",,ERROR,13.3,,,,,,,,,,"Simulation error: Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""3zZUjM8h55y9d019DIaEr1e"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 62,
+    ""end"": 89,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+58,"group_neutralize(-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 120), 120), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+59,"group_neutralize(-ts_regression(returns, group_mean(returns, market), 250), subindustry)",,ERROR,61.6,,,,,,,,,,"Simulation error: Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""20q7VnczQ4iecpHZdrQHCep"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Invalid number of inputs : 2, should be exactly 3 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 41,
+    ""end"": 68,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+59,"group_neutralize(-ts_regression(returns, group_mean(returns, market), 250), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+60,"group_neutralize(-(close - ts_mean(close, 40)) / (ts_std_dev(close, 40) + 1e-6), subindustry)",,ERROR,6.3,,,,,,,,,,"Simulation error: Unexpected character 'e' near ""e, 40) + 1e-6), subi"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+{
+  ""id"": ""2GhTzUg984hx9VXtpCKRJpG"",
+  ""type"": ""REGULAR"",
+  ""status"": ""ERROR"",
+  ""message"": ""Unexpected character 'e' near \""e, 40) + 1e-6), subi\"". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>"",
+  ""location"": {
+    ""line"": 1,
+    ""start"": 75,
+    ""end"": 76,
+    ""property"": ""regular""
+  },
+  ""links"": {
+    ""linkToCommonErrorMessages"": ""https://support.worldquantbrain.com/hc/en-us/articles/18423410021783--BRAIN-TIPS-Troubleshooting-common-error-messages""
+  }
+}"
+60,"group_neutralize(-(close - ts_mean(close, 40)) / (ts_std_dev(close, 40) + 1e-6), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+61,"group_neutralize(ts_mean(abs(returns) / (volume * close + 1), 60), subindustry)",leVq6KJ7,OK,189.9,below-threshold,-1.23,-1.69,0.0549,-0.2366,1.2742,-0.008618,958,2113,
+61,"group_neutralize(ts_mean(abs(returns) / (volume * close + 1), 60), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+62,"group_neutralize(rank(volume / ts_mean(volume, 60)), subindustry)",omKpwRPb,OK,101.4,below-threshold,1.15,0.64,0.1966,0.0605,0.0631,0.000615,1572,1498,
+62,"group_neutralize(rank(volume / ts_mean(volume, 60)), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+63,"group_neutralize(-ts_corr(rank(close), rank(volume), 20), subindustry)",3q7bYOMQ,OK,100.8,below-threshold,0.81,0.41,0.1335,0.0347,0.0793,0.00052,1530,1536,
+63,"group_neutralize(-ts_corr(rank(close), rank(volume), 20), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+64,"group_neutralize(ts_mean(close, 12) / ts_mean(close, 100) - 1, subindustry)",kq37kzmP,OK,97.4,below-threshold,-0.37,-0.27,0.0504,-0.065,0.3991,-0.00258,1521,1550,
+64,"group_neutralize(ts_mean(close, 12) / ts_mean(close, 100) - 1, subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+65,"group_neutralize(ts_delta(ts_delta(close, 10), 10), subindustry)",leVqkk9A,OK,251.3,below-threshold,-0.19,-0.05,0.2215,-0.0165,0.1399,-0.000149,1530,1532,
+65,"group_neutralize(ts_delta(ts_delta(close, 10), 10), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+66,"group_neutralize(-ts_mean((high - low) / close, 20), subindustry)",QPaJqbPM,OK,229.7,below-threshold,0.62,0.69,0.0434,0.153,0.7982,0.007047,1786,1285,
+66,"group_neutralize(-ts_mean((high - low) / close, 20), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+67,"group_neutralize(-ts_std_dev(min(returns, 0), 120), subindustry)",d5xXgoKK,OK,160.1,below-threshold,0.01,0.0,0.0222,0.0017,0.5984,0.000157,1797,1274,
+67,"group_neutralize(-ts_std_dev(min(returns, 0), 120), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+68,"group_neutralize(rank(ts_delay(ts_mean(returns, 20), 240)), subindustry)",Grwa6rYP,OK,172.6,below-threshold,-0.2,-0.07,0.1095,-0.0136,0.1193,-0.000249,1442,1442,
+68,"group_neutralize(rank(ts_delay(ts_mean(returns, 20), 240)), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+69,"rank(ts_mean(returns, 250) - ts_mean(returns, 10))",MPpWXAEL,OK,131.5,below-threshold,0.28,0.12,0.1616,0.0283,0.1279,0.000351,1534,1537,
+69,"rank(ts_mean(returns, 250) - ts_mean(returns, 10))",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+70,"-ts_rank(returns, 10)",6Xw81EZY,ERROR,184.2,,2.1,1.06,0.5743,0.1469,0.0506,0.000512,1536,1535,"submit_alpha poll failed [403]: {""is"":{""checks"":[{""name"":""LOW_SHARPE"",""result"":""PASS"",""limit"":1.25,""value"":2.1},{""name"":""LOW_FITNESS"",""result"":""PASS"",""limit"":1.0,""value"":1.06},{""name"":""LOW_TURNOVER"",""result"":""PASS"",""limit"":0.01,""value"":0.5743},{""name"":""HIGH_TURNOVER"",""result"":""PASS"",""limit"":0.7,""value"":0.5743},{""name"":""CONCENTRATED_WEIGHT"",""result"":""PASS""},{""name"":""LOW_SUB_UNIVERSE_SHARPE"",""result"":""PASS"",""limit"":0.91,""value"":1.81},{""name"":""SELF_CORRELATION"",""result"":""FAIL"",""limit"":0.7,""value"":0.7017},{""name"":""MATCHES_COMPETITION"",""result"":""PASS"",""competitions"":[{""id"":""challenge"",""name"":""Challenge""},{""id"":""IQC2026S2"",""name"":""International Quant Championship 2026 Stage 2""}]}],""selfCorrelated"":{""schema"":{""name"":""selfCorrelation"",""title"":""Self Correlated"",""properties"":[{""name"":""id"",""title"":""Id"",""type"":""string""},{""name"":""name"",""title"":""Name"",""type"":""string""},{""name"":""instrumentType"",""title"":""Instrument Type"",""type"":""string""},{""name"":""region"",""title"":""Region"",""type"":""string""},{""name"":""universe"",""title"":""Universe"",""type"":""string""},{""name"":""correlation"",""title"":""Correlation"",""type"":""decimal""},{""name"":""sharpe"",""title"":""Sharpe"",""type"":""decimal""},{""name"":""returns"",""title"":""Returns"",""type"":""percent""},{""name"":""turnover"",""title"":""Turnover"",""type"":""percent""},{""name"":""fitness"",""title"":""Fitness"",""type"":""decimal""},{""name"":""margin"",""title"":""Margin"",""type"":""permyriad""}]},""records"":[[""pwEZpwgg"",null,""EQUITY"",""USA"",""TOP3000"",0.7017,2.01,0.152,0.5565,1.05,0.000546]],""min"":null,""max"":0.7017}}}"
+70,"-ts_rank(returns, 10)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+71,"ts_mean(close, 20) / ts_mean(close, 50) - 1",qMA1dEwV,OK,143.4,below-threshold,-0.38,-0.26,0.0706,-0.0602,0.4004,-0.001705,1545,1526,
+71,"ts_mean(close, 20) / ts_mean(close, 50) - 1",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+72,"group_neutralize(rank(ts_mean(returns, 250) - ts_mean(returns, 10)), subindustry)",vRLq9E03,OK,217.3,below-threshold,0.28,0.12,0.1612,0.0287,0.1281,0.000356,1534,1537,
+72,"group_neutralize(rank(ts_mean(returns, 250) - ts_mean(returns, 10)), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+73,"group_neutralize(-ts_rank(returns, 10), subindustry)",vRLqzMZ3,OK,141.2,SUBMITTED,2.07,1.04,0.582,0.1456,0.0632,0.0005,1535,1536,
+73,"group_neutralize(-ts_rank(returns, 10), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+74,"group_neutralize(ts_mean(close, 20) / ts_mean(close, 50) - 1, subindustry)",KPb08eop,OK,79.5,below-threshold,-0.39,-0.28,0.0699,-0.0626,0.4107,-0.001793,1544,1527,
+74,"group_neutralize(ts_mean(close, 20) / ts_mean(close, 50) - 1, subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+75,"rank(ts_mean(returns, 250) - ts_mean(returns, 20))",LLpjXk19,OK,139.1,below-threshold,0.41,0.24,0.1083,0.0412,0.1209,0.000761,1540,1531,
+75,"rank(ts_mean(returns, 250) - ts_mean(returns, 20))",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+76,"ts_mean(close, 20) / ts_mean(close, 100) - 1",3q7b6lEZ,OK,109.6,below-threshold,-0.31,-0.21,0.0462,-0.0548,0.3939,-0.00237,1530,1541,
+76,"ts_mean(close, 20) / ts_mean(close, 100) - 1",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+77,"group_neutralize(rank(ts_mean(returns, 250) - ts_mean(returns, 20)), subindustry)",npgJzeA3,OK,157.0,below-threshold,0.42,0.24,0.108,0.0414,0.1205,0.000768,1540,1531,
+77,"group_neutralize(rank(ts_mean(returns, 250) - ts_mean(returns, 20)), subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+78,"group_neutralize(ts_mean(close, 20) / ts_mean(close, 100) - 1, subindustry)",1Y79mRjm,OK,85.8,below-threshold,-0.32,-0.22,0.0457,-0.0575,0.3944,-0.002516,1529,1542,
+78,"group_neutralize(ts_mean(close, 20) / ts_mean(close, 100) - 1, subindustry)",,ERROR,0.0,,,,,,,,,,"HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations (Caused by NameResolutionError(""HTTPSConnection(host='api.worldquantbrain.com', port=443): Failed to resolve 'api.worldquantbrain.com' ([Errno 8] nodename nor servname provided, or not known)""))"

@@ -32,16 +32,36 @@ That's it. Everything below is detail.
 
 | Tool | Does | Output |
 |------|------|--------|
-| `generate.py` | Make candidate expressions | `generated_alphas.txt` |
+| `smart_generate.py` | **Thesis-driven** alphas (real factors, neutralized) | `generated_alphas.txt` + `thesis_sheet.md` |
+| `generate.py` | Simple parameter-sweep alphas | `generated_alphas.txt` |
 | `automate.py` | Simulate a list of expressions | `results.csv` (+ `pnl/`) |
 | `gather.py` | Download every alpha on your account | `alphas_inventory.csv` |
 
 ---
 
 ### 1. Generate
+
+**Smart (recommended)** — alphas built from real academic theses (momentum,
+reversal, low-vol, liquidity, lottery, seasonality…), wrapped in
+`group_neutralize` / `ts_decay_linear` like pro alphas. Also writes a
+`thesis_sheet.md` explaining the economics of each one.
 ```bash
-python generate.py --max 150                          # built-in price/volume fields
-python generate.py --from-api --n-fields 15 --max 300  # use REAL fields from your account
+python smart_generate.py --max 200                      # diverse thesis library
+python smart_generate.py --category momentum,reversal   # only some categories
+python smart_generate.py --decay                        # add low-turnover decay variants
+python smart_generate.py --from-api --n-fields 20       # unlock value/quality (real fundamentals)
+```
+
+**LLM agent** — Claude invents *novel* theses + expressions (needs `ANTHROPIC_API_KEY`):
+```bash
+pip install anthropic
+export ANTHROPIC_API_KEY="sk-ant-..."
+python smart_generate.py --llm --n-ideas 40
+```
+
+**Simple sweep** — just parameter combos of basic signals:
+```bash
+python generate.py --max 150
 ```
 
 ### 2. Simulate
@@ -88,7 +108,6 @@ free accounts get a `403`. Once upgraded, just add `--batch 10`. No other change
 | `--universe TOP1000` / `TOP500` | ~2–3× | ✅ now |
 | `--resume` | skips redone work | ✅ now |
 | `--batch 10` (multi-sim) | ~10× | ⛔ Consultant tier only |
-
 ---
 
 ## Input formats
@@ -148,7 +167,8 @@ close / ts_mean(close, 20) - 1
 |------|------|
 | `brain_client.py` | Core library (`BrainClient`, `SimulationResult`) |
 | `automate.py` | Batch simulation runner |
-| `generate.py` | Expression generator |
+| `smart_generate.py` | Thesis-driven + LLM alpha generator |
+| `generate.py` | Simple parameter-sweep generator |
 | `gather.py` | Account alpha downloader |
 | `example.py` | Single-alpha example |
 | `alphas.txt` / `alphas.json` | Sample inputs |

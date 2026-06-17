@@ -1,0 +1,314 @@
+[
+  {
+    "expression": "rank(ts_mean(returns, 200) - ts_mean(returns, 10))",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_rank(returns, 3)",
+    "settings": {}
+  },
+  {
+    "expression": "-(close / ts_mean(close, 240) - 1)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_std_dev(returns, 60)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 60), 60)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_regression(returns, group_mean(returns, market), 120)",
+    "settings": {}
+  },
+  {
+    "expression": "-(close - ts_mean(close, 20)) / (ts_std_dev(close, 20) + 1e-6)",
+    "settings": {}
+  },
+  {
+    "expression": "close / ts_max(high, 240)",
+    "settings": {}
+  },
+  {
+    "expression": "ts_mean(abs(returns) / (volume * close + 1), 20)",
+    "settings": {}
+  },
+  {
+    "expression": "rank(volume / ts_mean(volume, 20))",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_corr(rank(close), rank(volume), 10)",
+    "settings": {}
+  },
+  {
+    "expression": "ts_mean(close, 12) / ts_mean(close, 50) - 1",
+    "settings": {}
+  },
+  {
+    "expression": "ts_delta(ts_delta(close, 5), 5)",
+    "settings": {}
+  },
+  {
+    "expression": "rank(open / ts_delay(close, 1) - 1)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_mean((high - low) / close, 10)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_std_dev(min(returns, 0), 60)",
+    "settings": {}
+  },
+  {
+    "expression": "-(close / vwap - 1)",
+    "settings": {}
+  },
+  {
+    "expression": "rank(ts_delay(ts_mean(returns, 5), 240))",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_max(returns, 20)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(rank(ts_mean(returns, 200) - ts_mean(returns, 10)), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_rank(returns, 3), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-(close / ts_mean(close, 240) - 1), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_std_dev(returns, 60), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 60), 60), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_regression(returns, group_mean(returns, market), 120), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-(close - ts_mean(close, 20)) / (ts_std_dev(close, 20) + 1e-6), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(close / ts_max(high, 240), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(ts_mean(abs(returns) / (volume * close + 1), 20), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(rank(volume / ts_mean(volume, 20)), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_corr(rank(close), rank(volume), 10), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(ts_mean(close, 12) / ts_mean(close, 50) - 1, subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(ts_delta(ts_delta(close, 5), 5), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(rank(open / ts_delay(close, 1) - 1), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_mean((high - low) / close, 10), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_std_dev(min(returns, 0), 60), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-(close / vwap - 1), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(rank(ts_delay(ts_mean(returns, 5), 240)), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_max(returns, 20), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "rank(ts_mean(returns, 200) - ts_mean(returns, 20))",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_rank(returns, 5)",
+    "settings": {}
+  },
+  {
+    "expression": "-(close / ts_mean(close, 500) - 1)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_std_dev(returns, 120)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 120), 120)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_regression(returns, group_mean(returns, market), 250)",
+    "settings": {}
+  },
+  {
+    "expression": "-(close - ts_mean(close, 40)) / (ts_std_dev(close, 40) + 1e-6)",
+    "settings": {}
+  },
+  {
+    "expression": "ts_mean(abs(returns) / (volume * close + 1), 60)",
+    "settings": {}
+  },
+  {
+    "expression": "rank(volume / ts_mean(volume, 60))",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_corr(rank(close), rank(volume), 20)",
+    "settings": {}
+  },
+  {
+    "expression": "ts_mean(close, 12) / ts_mean(close, 100) - 1",
+    "settings": {}
+  },
+  {
+    "expression": "ts_delta(ts_delta(close, 10), 10)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_mean((high - low) / close, 20)",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_std_dev(min(returns, 0), 120)",
+    "settings": {}
+  },
+  {
+    "expression": "rank(ts_delay(ts_mean(returns, 20), 240))",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(rank(ts_mean(returns, 200) - ts_mean(returns, 20)), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_rank(returns, 5), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-(close / ts_mean(close, 500) - 1), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_std_dev(returns, 120), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_std_dev(returns - ts_regression(returns, group_mean(returns, market), 120), 120), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_regression(returns, group_mean(returns, market), 250), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-(close - ts_mean(close, 40)) / (ts_std_dev(close, 40) + 1e-6), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(ts_mean(abs(returns) / (volume * close + 1), 60), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(rank(volume / ts_mean(volume, 60)), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_corr(rank(close), rank(volume), 20), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(ts_mean(close, 12) / ts_mean(close, 100) - 1, subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(ts_delta(ts_delta(close, 10), 10), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_mean((high - low) / close, 20), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_std_dev(min(returns, 0), 120), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(rank(ts_delay(ts_mean(returns, 20), 240)), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "rank(ts_mean(returns, 250) - ts_mean(returns, 10))",
+    "settings": {}
+  },
+  {
+    "expression": "-ts_rank(returns, 10)",
+    "settings": {}
+  },
+  {
+    "expression": "ts_mean(close, 20) / ts_mean(close, 50) - 1",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(rank(ts_mean(returns, 250) - ts_mean(returns, 10)), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(-ts_rank(returns, 10), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(ts_mean(close, 20) / ts_mean(close, 50) - 1, subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "rank(ts_mean(returns, 250) - ts_mean(returns, 20))",
+    "settings": {}
+  },
+  {
+    "expression": "ts_mean(close, 20) / ts_mean(close, 100) - 1",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(rank(ts_mean(returns, 250) - ts_mean(returns, 20)), subindustry)",
+    "settings": {}
+  },
+  {
+    "expression": "group_neutralize(ts_mean(close, 20) / ts_mean(close, 100) - 1, subindustry)",
+    "settings": {}
+  }
+]

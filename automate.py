@@ -286,7 +286,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--resume", action="store_true",
                         help="Skip expressions already simulated OK in --out "
                              "(lets you re-run a crashed batch without redoing work).")
-    parser.add_argument("--out", default="results.csv", help="Output CSV path.")
+    parser.add_argument("--out", default=None, help="Output CSV path (default: auto-generates in results/).")
     parser.add_argument("--region", help="Override region for all alphas.")
     parser.add_argument("--universe", help="Override universe for all alphas.")
     parser.add_argument("--neutralization", help="Override neutralization for all alphas.")
@@ -304,6 +304,23 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--yes", action="store_true",
                         help="Skip the auto-submit confirmation prompt.")
     args = parser.parse_args(argv)
+
+    if args.out is None:
+        os.makedirs("results", exist_ok=True)
+        max_n = 0
+        for fname in os.listdir("results"):
+            if fname.startswith("results_") and fname.endswith(".csv"):
+                try:
+                    num = int(fname[8:-4])
+                    if num > max_n:
+                        max_n = num
+                except ValueError:
+                    pass
+        if args.resume and max_n > 0:
+            args.out = os.path.join("results", f"results_{max_n}.csv")
+        else:
+            args.out = os.path.join("results", f"results_{max_n + 1}.csv")
+        log(f"Auto-selected output file: {args.out}")
 
     # CLI overrides applied on top of every alpha's own settings.
     cli_overrides: Dict[str, Any] = {}
